@@ -1,5 +1,6 @@
 # Sprinkle-of-Love
-Aplikasi dating sederhana berbasis Python Tkinter (Tugas UAS Pemrograman Dasar)
+(Tugas UAS Pemrograman Dasar)
+Sprinkle of Love adalah aplikasi desktop berbasis GUI (Tkinter) yang mempertemukan pengguna dengan calon pasangan atau teman ngobrol berdasarkan kecocokan. Pengguna mendaftar dengan username unik, nama panggilan, umur (minimal 18 tahun), jenis kelamin, hobi, dan foto profil opsional, lalu mengerjakan kuis kepribadian yang hasilnya berupa satu dari empat tipe: Si Paling Perasa, Si Paling Santai, Si Paling Kocak, atau Cuek Tapi Sayang
 
 Dosen Pengampu : Sabrina Amelialevi, S.Kom, M.Kom
 
