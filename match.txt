@@ -1,0 +1,43 @@
+09/12/2026 11:18|Kaka|Salsa|80|Kencan di Kafe Estetik (diajak Kaka)
+09/12/2026 12:34|Salsa|Ayden|80|Belum diatur
+11/12/2026 11:18|Ayden|Cia|70|Belum diatur
+11/12/2026 11:55|Elzhard|Salsa|60|Belum diatur
+11/12/2026 21:53|Ayden|Gisel|60|Kencan di Taman Kota / Piknik (diajak Ayden)
+11/12/2026 22:48|Celine|Bryan|80|Belum diatur
+11/12/2026 23:06|Gisel|Sagara|80|Belum diatur
+11/12/2026 23:11|Cia|Narendra|90|Belum diatur
+11/12/2026 23:11|Cia|Kevin|70|Belum diatur
+11/12/2026 23:11|Cia|Leo|70|Belum diatur
+11/12/2026 23:12|Cia|Dean|70|Belum diatur
+11/12/2026 23:12|Cia|Zayn|50|Belum diatur
+11/12/2026 23:12|Cia|Sagara|50|Belum diatur
+12/12/2026 14:25|Celine|Rangga|80|Belum diatur
+12/12/2026 14:25|Celine|Kafka|80|Belum diatur
+12/12/2026 14:26|Celine|Justin|80|Belum diatur
+12/12/2026 14:26|Celine|Elvano|80|Belum diatur
+12/12/2026 14:26|Celine|Arga|80|Belum diatur
+12/12/2026 14:26|Celine|Zayn|70|Belum diatur
+12/12/2026 14:26|Celine|Sagara|60|Belum diatur
+12/12/2026 14:28|Salsa|Rangga|100|Belum diatur
+12/12/2026 14:28|Salsa|Narendra|80|Belum diatur
+12/12/2026 14:28|Salsa|Kevin|80|Belum diatur
+12/12/2026 14:29|Salsa|Justin|80|Belum diatur
+12/12/2026 14:29|Salsa|Arga|80|Belum diatur
+12/12/2026 15:10|Gisel|Arga|100|Belum diatur
+12/12/2026 15:11|Gisel|Rangga|80|Belum diatur
+12/12/2026 15:30|Shaka|Winter|90|Belum diatur
+12/12/2026 21:55|Ayden|Vale|70|Belum diatur
+12/12/2026 22:02|Ayden|Launa|80|Belum diatur
+12/12/2026 22:04|Jesslyn|Ayden|60|Belum diatur
+12/12/2026 22:12|Salsa|Edgar|80|Belum diatur
+12/12/2026 22:42|Shaka|Melyn|100|Belum diatur
+12/12/2026 22:43|Melyn|Nathan|90|Belum diatur
+13/12/2026 17:51|Salsa|Lio|100|Belum diatur
+13/12/2026 18:00|Salsa|Adrian|80|Belum diatur
+13/12/2026 20:55|Kafka|Abel|90|Belum diatur
+13/12/2026 21:20|Devan|Dela|80|Kencan di Taman Kota / Piknik (diajak Devan)
+14/12/2026 10:39|Baskara|Cela|80|Kencan di Nonton Bioskop (diajak Cela)
+14/12/2026 15:51|Kanaka|Arka|90|Belum diatur
+14/12/2026 17:26|Salsa|Varrel|80|Belum diatur
+14/12/2026 21:59|Elzhard|Kania|80|Belum diatur
+14/12/2026 22:02|Elzhard|Amelia|80|Belum diatur
